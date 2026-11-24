@@ -6,6 +6,10 @@ Vulintus' OmniTrak Three-Nosepoke Module (OT-3P) is a standalone unit consisting
 
 ---
 
+## Variants
+
+---
+
 ## Programming
 
 To program the module in the Arduino IDE, install the [Vulintus Board Definitions](https://github.com/Vulintus/Vulintus_Board_Definitions) and select "OmniTrak Three-Nosepoke Module (OT-3P)" from "Vulintus AVR Devices" as the target board. Then, in the Tools menu, set the "Circuit Board Version" to "Version 2.3" (it will be the only option). The pin definitions below refer to that board definition.
