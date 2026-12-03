@@ -1,6 +1,6 @@
 # MotoTrak Spherical Treadmill Module (MT-ST)
 
-![MotoTrak Spherical Treadmill Module (MT-ST)](images\mototrak_spherical_treadmill.png)
+![MotoTrak Spherical Treadmill Module (MT-ST)](modules\images\mototrak_spherical_treadmill.png)
 
 ## Module Description
 
