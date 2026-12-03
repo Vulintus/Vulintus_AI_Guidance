@@ -19,4 +19,4 @@ To program the module in the Arduino IDE, install the [Vulintus Board Definition
 
 ## Electronics
 
-The OmniTrak Nosepoke Module was designed around an ATmega328 microcontroller, so that users can easily reprogram it using the Arduino IDE using Arduino's built-in drivers for the Arduino UNO. The circuit includes an FTDI FT230X USB-to-UART bridge so that the module canbe directly connected to a computer through its integrated USB-C jack.
+The OmniTrak Nosepoke Module was designed around an ATmega328 microcontroller, so that users can easily reprogram it using the Arduino IDE using Arduino's built-in drivers for the Arduino UNO. The circuit includes an FTDI FT230X USB-to-UART bridge so that the module can be directly connected to a computer through its integrated USB-C jack.

@@ -16,7 +16,7 @@ To program the module in the Arduino IDE, install the [Vulintus Board Definition
 
 ---
 
-## Electronics
+## Components
 
 The OmniTrak Three-Nosepoke Module was designed around an ATmega328 microcontroller so that customers can easily reprogram it using the Arduino IDE by treating it as an Arduino Uno. The circuit includes an FTDI FT230X USB-to-UART bridge, so that the module can be directly connected to a computer through its integrated USB-C jack. 
 
